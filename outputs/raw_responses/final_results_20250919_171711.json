@@ -1,0 +1,484 @@
+{
+  "timestamp": "20250919_171711",
+  "model": "gpt-4o",
+  "overall_rankings": {
+    "PDFPlumber": 8.459999999999999,
+    "Camelot": 8.41,
+    "PyMuPDF": 7.844999999999999,
+    "PyPDF2": 7.695,
+    "PDFMiner": 7.657500000000001,
+    "Tabula": 1.1
+  },
+  "extraction_stats": {
+    "PyPDF2": {
+      "chars": 39717,
+      "time": 0.75,
+      "tables": 0,
+      "pages": 15
+    },
+    "PDFPlumber": {
+      "chars": 43727,
+      "time": 2.24,
+      "tables": 10,
+      "pages": 15
+    },
+    "PyMuPDF": {
+      "chars": 39742,
+      "time": 1.01,
+      "tables": 17,
+      "pages": 15
+    },
+    "PDFMiner": {
+      "chars": 40145,
+      "time": 3.15,
+      "tables": 0,
+      "pages": 15
+    },
+    "Tabula": {
+      "chars": 141,
+      "time": 0.24,
+      "tables": 0,
+      "pages": 0
+    },
+    "Camelot": {
+      "chars": 87974,
+      "time": 22.11,
+      "tables": 18,
+      "pages": 15
+    }
+  },
+  "judge_scores": {
+    "Q1": {
+      "PyPDF2": {
+        "accuracy": 8.5,
+        "completeness": 8.0,
+        "clarity": 8.5,
+        "relevance": 9.0
+      },
+      "PDFPlumber": {
+        "accuracy": 9.0,
+        "completeness": 9.0,
+        "clarity": 9.0,
+        "relevance": 9.5
+      },
+      "PyMuPDF": {
+        "accuracy": 8.7,
+        "completeness": 8.5,
+        "clarity": 8.8,
+        "relevance": 9.0
+      },
+      "PDFMiner": {
+        "accuracy": 8.6,
+        "completeness": 8.4,
+        "clarity": 8.5,
+        "relevance": 8.8
+      },
+      "Tabula": {
+        "accuracy": 1.0,
+        "completeness": 1.0,
+        "clarity": 1.0,
+        "relevance": 1.0
+      },
+      "Camelot": {
+        "accuracy": 8.3,
+        "completeness": 8.2,
+        "clarity": 8.0,
+        "relevance": 8.5
+      }
+    },
+    "Q2": {
+      "PyPDF2": {
+        "accuracy": 8.2,
+        "completeness": 8.0,
+        "clarity": 8.3,
+        "relevance": 8.5
+      },
+      "PDFPlumber": {
+        "accuracy": 8.8,
+        "completeness": 8.7,
+        "clarity": 8.5,
+        "relevance": 9.0
+      },
+      "PyMuPDF": {
+        "accuracy": 8.5,
+        "completeness": 8.3,
+        "clarity": 8.6,
+        "relevance": 8.7
+      },
+      "PDFMiner": {
+        "accuracy": 8.4,
+        "completeness": 8.2,
+        "clarity": 8.4,
+        "relevance": 8.5
+      },
+      "Tabula": {
+        "accuracy": 1.0,
+        "completeness": 1.0,
+        "clarity": 1.0,
+        "relevance": 1.0
+      },
+      "Camelot": {
+        "accuracy": 7.8,
+        "completeness": 7.5,
+        "clarity": 7.6,
+        "relevance": 8.0
+      }
+    },
+    "Q3": {
+      "PyPDF2": {
+        "accuracy": 8.0,
+        "completeness": 7.8,
+        "clarity": 8.2,
+        "relevance": 8.5
+      },
+      "PDFPlumber": {
+        "accuracy": 9.2,
+        "completeness": 9.0,
+        "clarity": 8.8,
+        "relevance": 9.0
+      },
+      "PyMuPDF": {
+        "accuracy": 8.3,
+        "completeness": 8.0,
+        "clarity": 8.4,
+        "relevance": 8.5
+      },
+      "PDFMiner": {
+        "accuracy": 8.1,
+        "completeness": 7.9,
+        "clarity": 8.2,
+        "relevance": 8.3
+      },
+      "Tabula": {
+        "accuracy": 2.0,
+        "completeness": 2.0,
+        "clarity": 2.0,
+        "relevance": 2.0
+      },
+      "Camelot": {
+        "accuracy": 9.4,
+        "completeness": 9.3,
+        "clarity": 8.9,
+        "relevance": 9.2
+      }
+    },
+    "Q4": {
+      "PyPDF2": {
+        "accuracy": 8.8,
+        "completeness": 8.5,
+        "clarity": 9.0,
+        "relevance": 9.0
+      },
+      "PDFPlumber": {
+        "accuracy": 9.8,
+        "completeness": 9.7,
+        "clarity": 9.5,
+        "relevance": 9.5
+      },
+      "PyMuPDF": {
+        "accuracy": 8.9,
+        "completeness": 8.7,
+        "clarity": 9.0,
+        "relevance": 9.0
+      },
+      "PDFMiner": {
+        "accuracy": 8.7,
+        "completeness": 8.5,
+        "clarity": 8.8,
+        "relevance": 8.9
+      },
+      "Tabula": {
+        "accuracy": 1.0,
+        "completeness": 1.0,
+        "clarity": 1.0,
+        "relevance": 1.0
+      },
+      "Camelot": {
+        "accuracy": 9.6,
+        "completeness": 9.5,
+        "clarity": 9.3,
+        "relevance": 9.4
+      }
+    },
+    "Q5": {
+      "PyPDF2": {
+        "accuracy": 7.5,
+        "completeness": 7.0,
+        "clarity": 7.8,
+        "relevance": 8.0
+      },
+      "PDFPlumber": {
+        "accuracy": 8.2,
+        "completeness": 7.8,
+        "clarity": 8.3,
+        "relevance": 8.5
+      },
+      "PyMuPDF": {
+        "accuracy": 7.6,
+        "completeness": 7.2,
+        "clarity": 7.9,
+        "relevance": 8.0
+      },
+      "PDFMiner": {
+        "accuracy": 7.4,
+        "completeness": 7.0,
+        "clarity": 7.6,
+        "relevance": 7.8
+      },
+      "Tabula": {
+        "accuracy": 1.0,
+        "completeness": 1.0,
+        "clarity": 1.0,
+        "relevance": 1.0
+      },
+      "Camelot": {
+        "accuracy": 8.5,
+        "completeness": 8.0,
+        "clarity": 8.4,
+        "relevance": 8.6
+      }
+    },
+    "Q6": {
+      "PyPDF2": {
+        "accuracy": 7.0,
+        "completeness": 6.5,
+        "clarity": 7.3,
+        "relevance": 7.5
+      },
+      "PDFPlumber": {
+        "accuracy": 8.0,
+        "completeness": 7.5,
+        "clarity": 8.0,
+        "relevance": 8.2
+      },
+      "PyMuPDF": {
+        "accuracy": 7.2,
+        "completeness": 6.8,
+        "clarity": 7.4,
+        "relevance": 7.6
+      },
+      "PDFMiner": {
+        "accuracy": 7.1,
+        "completeness": 6.7,
+        "clarity": 7.2,
+        "relevance": 7.4
+      },
+      "Tabula": {
+        "accuracy": 1.0,
+        "completeness": 1.0,
+        "clarity": 1.0,
+        "relevance": 1.0
+      },
+      "Camelot": {
+        "accuracy": 8.3,
+        "completeness": 7.8,
+        "clarity": 8.1,
+        "relevance": 8.4
+      }
+    },
+    "Q7": {
+      "PyPDF2": {
+        "accuracy": 7.8,
+        "completeness": 7.5,
+        "clarity": 8.0,
+        "relevance": 8.2
+      },
+      "PDFPlumber": {
+        "accuracy": 8.9,
+        "completeness": 8.5,
+        "clarity": 8.7,
+        "relevance": 8.9
+      },
+      "PyMuPDF": {
+        "accuracy": 7.9,
+        "completeness": 7.6,
+        "clarity": 8.1,
+        "relevance": 8.3
+      },
+      "PDFMiner": {
+        "accuracy": 7.7,
+        "completeness": 7.4,
+        "clarity": 7.9,
+        "relevance": 8.0
+      },
+      "Tabula": {
+        "accuracy": 1.0,
+        "completeness": 1.0,
+        "clarity": 1.0,
+        "relevance": 1.0
+      },
+      "Camelot": {
+        "accuracy": 9.0,
+        "completeness": 8.7,
+        "clarity": 8.8,
+        "relevance": 9.0
+      }
+    },
+    "Q8": {
+      "PyPDF2": {
+        "accuracy": 6.5,
+        "completeness": 6.0,
+        "clarity": 6.8,
+        "relevance": 7.0
+      },
+      "PDFPlumber": {
+        "accuracy": 7.5,
+        "completeness": 7.0,
+        "clarity": 7.5,
+        "relevance": 7.8
+      },
+      "PyMuPDF": {
+        "accuracy": 6.7,
+        "completeness": 6.2,
+        "clarity": 6.9,
+        "relevance": 7.1
+      },
+      "PDFMiner": {
+        "accuracy": 6.6,
+        "completeness": 6.1,
+        "clarity": 6.7,
+        "relevance": 6.9
+      },
+      "Tabula": {
+        "accuracy": 1.0,
+        "completeness": 1.0,
+        "clarity": 1.0,
+        "relevance": 1.0
+      },
+      "Camelot": {
+        "accuracy": 7.8,
+        "completeness": 7.3,
+        "clarity": 7.7,
+        "relevance": 8.0
+      }
+    },
+    "Q9": {
+      "PyPDF2": {
+        "accuracy": 6.8,
+        "completeness": 6.3,
+        "clarity": 7.0,
+        "relevance": 7.2
+      },
+      "PDFPlumber": {
+        "accuracy": 7.7,
+        "completeness": 7.2,
+        "clarity": 7.6,
+        "relevance": 7.9
+      },
+      "PyMuPDF": {
+        "accuracy": 6.9,
+        "completeness": 6.4,
+        "clarity": 7.1,
+        "relevance": 7.3
+      },
+      "PDFMiner": {
+        "accuracy": 6.7,
+        "completeness": 6.2,
+        "clarity": 6.9,
+        "relevance": 7.0
+      },
+      "Tabula": {
+        "accuracy": 1.0,
+        "completeness": 1.0,
+        "clarity": 1.0,
+        "relevance": 1.0
+      },
+      "Camelot": {
+        "accuracy": 8.0,
+        "completeness": 7.5,
+        "clarity": 7.9,
+        "relevance": 8.2
+      }
+    },
+    "Q10": {
+      "PyPDF2": {
+        "accuracy": 7.3,
+        "completeness": 6.8,
+        "clarity": 7.5,
+        "relevance": 7.7
+      },
+      "PDFPlumber": {
+        "accuracy": 8.3,
+        "completeness": 7.8,
+        "clarity": 8.2,
+        "relevance": 8.4
+      },
+      "PyMuPDF": {
+        "accuracy": 7.4,
+        "completeness": 6.9,
+        "clarity": 7.6,
+        "relevance": 7.8
+      },
+      "PDFMiner": {
+        "accuracy": 7.2,
+        "completeness": 6.7,
+        "clarity": 7.4,
+        "relevance": 7.5
+      },
+      "Tabula": {
+        "accuracy": 1.0,
+        "completeness": 1.0,
+        "clarity": 1.0,
+        "relevance": 1.0
+      },
+      "Camelot": {
+        "accuracy": 8.6,
+        "completeness": 8.1,
+        "clarity": 8.5,
+        "relevance": 8.7
+      }
+    }
+  },
+  "queries": [
+    {
+      "id": "Q1",
+      "query": "Summarize the PDF",
+      "expected": "The paper 'Attention Is All You Need' introduces the Transformer model, which replaces recurrence and convolutions with self-attention mechanisms. It describes the architecture (encoder-decoder with multi-head attention, feed-forward layers, positional encoding), training setup, and results. The Transformer achieves state-of-the-art BLEU scores on English-German (28.4) and English-French (41.8) translation, with lower computational cost. It generalizes well to other tasks such as constituency parsing."
+    },
+    {
+      "id": "Q2",
+      "query": "Explain the content of Figure 1",
+      "expected": "Figure 1 shows the overall Transformer architecture: the encoder on the left, consisting of stacked layers with multi-head self-attention and feed-forward sublayers, and the decoder on the right, which includes masked self-attention, encoder-decoder attention, and feed-forward sublayers. Both use residual connections and layer normalization."
+    },
+    {
+      "id": "Q3",
+      "query": "Explain the content of Table 2",
+      "expected": "Table 2 compares BLEU scores and training costs of various sequence-to-sequence models on English-German (EN-DE) and English-French (EN-FR) translation tasks. It shows that the Transformer achieves higher BLEU scores with significantly lower FLOP-based training costs compared to RNN- and CNN-based models. For example, Transformer big achieves 28.4 BLEU on EN-DE and 41.8 BLEU on EN-FR with lower training cost than GNMT or ConvS2S."
+    },
+    {
+      "id": "Q4",
+      "query": "Referring to Table 2, what is BLEU score EN-DE and EN-FR for MoE? What are BLEU scores for Transformer (base model) and Transformer (big)?",
+      "expected": "For MoE: EN-DE BLEU = 26.03, EN-FR BLEU = 40.56. For Transformer base: EN-DE BLEU = 27.3, EN-FR BLEU = 38.1. For Transformer big: EN-DE BLEU = 28.4, EN-FR BLEU = 41.8."
+    },
+    {
+      "id": "Q5",
+      "query": "According to Table 4, what are WSJ 23 F1 and Training for the Vinyals & Kaiser et al. parser? How about Huang & Harper (2009)?",
+      "expected": "Vinyals & Kaiser et al. (2014), WSJ-only discriminative: F1 = 88.3. Huang & Harper (2009), semi-supervised: F1 = 91.3."
+    },
+    {
+      "id": "Q6",
+      "query": "In Table 1, which layer type has the shortest maximum path length, and how does its per-layer complexity compare to convolutional layers with kernel size k?",
+      "expected": "Self-Attention has the shortest maximum path length (O(1)). Its per-layer complexity is O(n\u00b2\u00b7d), whereas convolutional layers have complexity O(k\u00b7n\u00b7d\u00b2)."
+    },
+    {
+      "id": "Q7",
+      "query": "According to Table 2, which non-Transformer single model achieved the highest BLEU score for EN-FR, and what was its training cost in FLOPs?",
+      "expected": "The non-Transformer single model with the highest EN-FR BLEU was ConvS2S, with BLEU = 40.46 and training cost = 1.5\u00b710\u00b2\u2070 FLOPs."
+    },
+    {
+      "id": "Q8",
+      "query": "From Table 3, when reducing the attention key size (dk), what trend is observed in BLEU scores, and which configuration achieved the lowest BLEU among the variations?",
+      "expected": "Reducing dk results in lower BLEU scores, indicating that smaller key sizes hurt model quality. The lowest BLEU reported among the listed variations was 23.7 (N=2, d_model=512, d_ff=2048, h=6)."
+    },
+    {
+      "id": "Q9",
+      "query": "Table 3 row (E) replaces sinusoidal encodings with positional embeddings. What were the perplexity and BLEU scores, and how do they compare to the base model?",
+      "expected": "Row (E) achieved perplexity 4.92 and BLEU 25.7. The base model had perplexity 4.92 and BLEU 25.8. The results are nearly identical, showing little difference between sinusoidal and learned positional encodings."
+    },
+    {
+      "id": "Q10",
+      "query": "In Table 4, how does the Transformer's WSJ-only discriminative performance compare to Petrov et al. (2006), and what does this imply about small-data regimes?",
+      "expected": "The Transformer (WSJ-only) achieved F1 91.3, while Petrov et al. (2006) achieved F1 90.4. This implies that the Transformer outperforms earlier discriminative parsers even in small-data regimes, overcoming limitations where RNNs typically struggled."
+    }
+  ]
+}

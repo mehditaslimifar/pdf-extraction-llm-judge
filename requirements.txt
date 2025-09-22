@@ -1,0 +1,16 @@
+# Core dependencies
+pandas>=2.0.0
+numpy>=1.20.0
+matplotlib>=3.5.0
+seaborn>=0.12.0
+
+# PDF extraction libraries
+pypdf2==3.0.1
+pdfplumber==0.10.3
+pymupdf==1.23.8
+camelot-py[cv]
+tabula-py
+pdfminer.six
+
+# Optional for enhanced features
+python-dotenv==1.0.0

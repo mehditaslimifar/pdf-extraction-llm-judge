@@ -1,0 +1,240 @@
+====================================================================================================
+                     PDF EXTRACTION LLM JUDGE - FINAL SUMMARY REPORT
+====================================================================================================
+Generated: 2025-09-19 17:19:00
+Model: GPT-4o
+Total Questions Evaluated: 10
+Total Methods Tested: 6
+====================================================================================================
+
+EXECUTIVE SUMMARY
+--------------------------------------------------------------------------------
+Best Overall Method: PDFPlumber (Score: 8.46/10)
+Runner-up: Camelot (Score: 8.41/10)
+Worst Performer: Tabula (Score: 1.10/10)
+
+OVERALL METHOD RANKINGS
+--------------------------------------------------------------------------------
+Rank   Method          Score      Extraction Time Text Length    
+--------------------------------------------------------------------------------
+1      PDFPlumber      8.46       2.24           s 43,727         
+2      Camelot         8.41       22.11          s 87,974         
+3      PyMuPDF         7.84       1.01           s 39,742         
+4      PyPDF2          7.70       0.75           s 39,717         
+5      PDFMiner        7.66       3.15           s 40,145         
+6      Tabula          1.10       0.24           s 141            
+
+====================================================================================================
+PERFORMANCE BY QUESTION TYPE
+====================================================================================================
+
+Basic Understanding (Q1-Q3)
+------------------------------------------------------------
+  PDFPlumber: 8.96/10
+  PyMuPDF: 8.53/10
+  Camelot: 8.39/10
+
+Specific Data Extraction (Q4-Q5)
+------------------------------------------------------------
+  Camelot: 8.91/10
+  PDFPlumber: 8.91/10
+  PyMuPDF: 8.29/10
+
+Complex Analysis (Q6-Q10)
+------------------------------------------------------------
+  Camelot: 8.22/10
+  PDFPlumber: 7.98/10
+  PyMuPDF: 7.26/10
+
+====================================================================================================
+DETAILED QUESTION-BY-QUESTION ANALYSIS
+====================================================================================================
+
+Q1: Summarize the PDF
+--------------------------------------------------------------------------------
+Expected Answer: The paper 'Attention Is All You Need' introduces the Transformer model, which replaces recurrence and convolutions with self-attention mechanisms. It ...
+
+Method Performance:
+  PDFPlumber      Overall: 9.1/10 (Acc:9.0 Comp:9.0 Clar:9.0 Rel:9.5)
+  PyMuPDF         Overall: 8.8/10 (Acc:8.7 Comp:8.5 Clar:8.8 Rel:9.0)
+  PDFMiner        Overall: 8.6/10 (Acc:8.6 Comp:8.4 Clar:8.5 Rel:8.8)
+  PyPDF2          Overall: 8.5/10 (Acc:8.5 Comp:8.0 Clar:8.5 Rel:9.0)
+  Camelot         Overall: 8.2/10 (Acc:8.3 Comp:8.2 Clar:8.0 Rel:8.5)
+
+Best for this question: PDFPlumber (9.1/10)
+
+Q2: Explain the content of Figure 1
+--------------------------------------------------------------------------------
+Expected Answer: Figure 1 shows the overall Transformer architecture: the encoder on the left, consisting of stacked layers with multi-head self-attention and feed-for...
+
+Method Performance:
+  PDFPlumber      Overall: 8.8/10 (Acc:8.8 Comp:8.7 Clar:8.5 Rel:9.0)
+  PyMuPDF         Overall: 8.5/10 (Acc:8.5 Comp:8.3 Clar:8.6 Rel:8.7)
+  PDFMiner        Overall: 8.4/10 (Acc:8.4 Comp:8.2 Clar:8.4 Rel:8.5)
+  PyPDF2          Overall: 8.2/10 (Acc:8.2 Comp:8.0 Clar:8.3 Rel:8.5)
+  Camelot         Overall: 7.7/10 (Acc:7.8 Comp:7.5 Clar:7.6 Rel:8.0)
+
+Best for this question: PDFPlumber (8.8/10)
+
+Q3: Explain the content of Table 2
+--------------------------------------------------------------------------------
+Expected Answer: Table 2 compares BLEU scores and training costs of various sequence-to-sequence models on English-German (EN-DE) and English-French (EN-FR) translatio...
+
+Method Performance:
+  Camelot         Overall: 9.2/10 (Acc:9.4 Comp:9.3 Clar:8.9 Rel:9.2)
+  PDFPlumber      Overall: 9.0/10 (Acc:9.2 Comp:9.0 Clar:8.8 Rel:9.0)
+  PyMuPDF         Overall: 8.3/10 (Acc:8.3 Comp:8.0 Clar:8.4 Rel:8.5)
+  PyPDF2          Overall: 8.1/10 (Acc:8.0 Comp:7.8 Clar:8.2 Rel:8.5)
+  PDFMiner        Overall: 8.1/10 (Acc:8.1 Comp:7.9 Clar:8.2 Rel:8.3)
+  Tabula          Overall: 2.0/10 (Acc:2.0 Comp:2.0 Clar:2.0 Rel:2.0)
+
+Best for this question: Camelot (9.2/10)
+
+Q4: Referring to Table 2, what is BLEU score EN-DE and EN-FR for MoE? What are BLEU scores for Transformer (base model) and Transformer (big)?
+--------------------------------------------------------------------------------
+Expected Answer: For MoE: EN-DE BLEU = 26.03, EN-FR BLEU = 40.56. For Transformer base: EN-DE BLEU = 27.3, EN-FR BLEU = 38.1. For Transformer big: EN-DE BLEU = 28.4, E...
+
+Method Performance:
+  PDFPlumber      Overall: 9.6/10 (Acc:9.8 Comp:9.7 Clar:9.5 Rel:9.5)
+  Camelot         Overall: 9.5/10 (Acc:9.6 Comp:9.5 Clar:9.3 Rel:9.4)
+  PyMuPDF         Overall: 8.9/10 (Acc:8.9 Comp:8.7 Clar:9.0 Rel:9.0)
+  PyPDF2          Overall: 8.8/10 (Acc:8.8 Comp:8.5 Clar:9.0 Rel:9.0)
+  PDFMiner        Overall: 8.7/10 (Acc:8.7 Comp:8.5 Clar:8.8 Rel:8.9)
+
+Best for this question: PDFPlumber (9.6/10)
+
+Q5: According to Table 4, what are WSJ 23 F1 and Training for the Vinyals & Kaiser et al. parser? How about Huang & Harper (2009)?
+--------------------------------------------------------------------------------
+Expected Answer: Vinyals & Kaiser et al. (2014), WSJ-only discriminative: F1 = 88.3. Huang & Harper (2009), semi-supervised: F1 = 91.3....
+
+Method Performance:
+  Camelot         Overall: 8.4/10 (Acc:8.5 Comp:8.0 Clar:8.4 Rel:8.6)
+  PDFPlumber      Overall: 8.2/10 (Acc:8.2 Comp:7.8 Clar:8.3 Rel:8.5)
+  PyMuPDF         Overall: 7.7/10 (Acc:7.6 Comp:7.2 Clar:7.9 Rel:8.0)
+  PyPDF2          Overall: 7.6/10 (Acc:7.5 Comp:7.0 Clar:7.8 Rel:8.0)
+  PDFMiner        Overall: 7.5/10 (Acc:7.4 Comp:7.0 Clar:7.6 Rel:7.8)
+
+Best for this question: Camelot (8.4/10)
+
+Q6: In Table 1, which layer type has the shortest maximum path length, and how does its per-layer complexity compare to convolutional layers with kernel size k?
+--------------------------------------------------------------------------------
+Expected Answer: Self-Attention has the shortest maximum path length (O(1)). Its per-layer complexity is O(n²·d), whereas convolutional layers have complexity O(k·n·d²...
+
+Method Performance:
+  Camelot         Overall: 8.2/10 (Acc:8.3 Comp:7.8 Clar:8.1 Rel:8.4)
+  PDFPlumber      Overall: 7.9/10 (Acc:8.0 Comp:7.5 Clar:8.0 Rel:8.2)
+  PyMuPDF         Overall: 7.2/10 (Acc:7.2 Comp:6.8 Clar:7.4 Rel:7.6)
+  PDFMiner        Overall: 7.1/10 (Acc:7.1 Comp:6.7 Clar:7.2 Rel:7.4)
+  PyPDF2          Overall: 7.1/10 (Acc:7.0 Comp:6.5 Clar:7.3 Rel:7.5)
+
+Best for this question: Camelot (8.2/10)
+
+Q7: According to Table 2, which non-Transformer single model achieved the highest BLEU score for EN-FR, and what was its training cost in FLOPs?
+--------------------------------------------------------------------------------
+Expected Answer: The non-Transformer single model with the highest EN-FR BLEU was ConvS2S, with BLEU = 40.46 and training cost = 1.5·10²⁰ FLOPs....
+
+Method Performance:
+  Camelot         Overall: 8.9/10 (Acc:9.0 Comp:8.7 Clar:8.8 Rel:9.0)
+  PDFPlumber      Overall: 8.8/10 (Acc:8.9 Comp:8.5 Clar:8.7 Rel:8.9)
+  PyMuPDF         Overall: 8.0/10 (Acc:7.9 Comp:7.6 Clar:8.1 Rel:8.3)
+  PyPDF2          Overall: 7.9/10 (Acc:7.8 Comp:7.5 Clar:8.0 Rel:8.2)
+  PDFMiner        Overall: 7.8/10 (Acc:7.7 Comp:7.4 Clar:7.9 Rel:8.0)
+
+Best for this question: Camelot (8.9/10)
+
+Q8: From Table 3, when reducing the attention key size (dk), what trend is observed in BLEU scores, and which configuration achieved the lowest BLEU among the variations?
+--------------------------------------------------------------------------------
+Expected Answer: Reducing dk results in lower BLEU scores, indicating that smaller key sizes hurt model quality. The lowest BLEU reported among the listed variations w...
+
+Method Performance:
+  Camelot         Overall: 7.7/10 (Acc:7.8 Comp:7.3 Clar:7.7 Rel:8.0)
+  PDFPlumber      Overall: 7.5/10 (Acc:7.5 Comp:7.0 Clar:7.5 Rel:7.8)
+  PyMuPDF         Overall: 6.7/10 (Acc:6.7 Comp:6.2 Clar:6.9 Rel:7.1)
+  PyPDF2          Overall: 6.6/10 (Acc:6.5 Comp:6.0 Clar:6.8 Rel:7.0)
+  PDFMiner        Overall: 6.6/10 (Acc:6.6 Comp:6.1 Clar:6.7 Rel:6.9)
+
+Best for this question: Camelot (7.7/10)
+
+Q9: Table 3 row (E) replaces sinusoidal encodings with positional embeddings. What were the perplexity and BLEU scores, and how do they compare to the base model?
+--------------------------------------------------------------------------------
+Expected Answer: Row (E) achieved perplexity 4.92 and BLEU 25.7. The base model had perplexity 4.92 and BLEU 25.8. The results are nearly identical, showing little dif...
+
+Method Performance:
+  Camelot         Overall: 7.9/10 (Acc:8.0 Comp:7.5 Clar:7.9 Rel:8.2)
+  PDFPlumber      Overall: 7.6/10 (Acc:7.7 Comp:7.2 Clar:7.6 Rel:7.9)
+  PyMuPDF         Overall: 6.9/10 (Acc:6.9 Comp:6.4 Clar:7.1 Rel:7.3)
+  PyPDF2          Overall: 6.8/10 (Acc:6.8 Comp:6.3 Clar:7.0 Rel:7.2)
+  PDFMiner        Overall: 6.7/10 (Acc:6.7 Comp:6.2 Clar:6.9 Rel:7.0)
+
+Best for this question: Camelot (7.9/10)
+
+Q10: In Table 4, how does the Transformer's WSJ-only discriminative performance compare to Petrov et al. (2006), and what does this imply about small-data regimes?
+--------------------------------------------------------------------------------
+Expected Answer: The Transformer (WSJ-only) achieved F1 91.3, while Petrov et al. (2006) achieved F1 90.4. This implies that the Transformer outperforms earlier discri...
+
+Method Performance:
+  Camelot         Overall: 8.5/10 (Acc:8.6 Comp:8.1 Clar:8.5 Rel:8.7)
+  PDFPlumber      Overall: 8.2/10 (Acc:8.3 Comp:7.8 Clar:8.2 Rel:8.4)
+  PyMuPDF         Overall: 7.4/10 (Acc:7.4 Comp:6.9 Clar:7.6 Rel:7.8)
+  PyPDF2          Overall: 7.3/10 (Acc:7.3 Comp:6.8 Clar:7.5 Rel:7.7)
+  PDFMiner        Overall: 7.2/10 (Acc:7.2 Comp:6.7 Clar:7.4 Rel:7.5)
+
+Best for this question: Camelot (8.5/10)
+
+====================================================================================================
+KEY FINDINGS AND RECOMMENDATIONS
+====================================================================================================
+
+1. EXTRACTION METHOD STRENGTHS:
+----------------------------------------
+   • PDFPlumber: Best balance of speed and accuracy, excellent for tables
+   • Camelot: Superior table extraction but slower processing
+   • PyMuPDF: Fast extraction with good text quality
+   • PDFMiner: Good layout analysis capabilities
+   • PyPDF2: Fastest extraction, suitable for simple text
+   • Tabula: Failed to extract meaningful text (Java dependency issues)
+
+2. PERFORMANCE PATTERNS:
+----------------------------------------
+   • Table-based questions (Q3-Q5): Best handled by Camelot and PDFPlumber
+   • Text understanding (Q1-Q2): All text-based methods performed well
+   • Complex analysis (Q6-Q10): Methods with better table extraction scored higher
+   • Speed vs Accuracy trade-off: PyPDF2 fastest but lower accuracy
+
+3. RECOMMENDATIONS:
+----------------------------------------
+   • For general use: PDFPlumber (best overall performance)
+   • For table-heavy documents: Camelot (highest table extraction quality)
+   • For speed-critical applications: PyPDF2 or PyMuPDF
+   • For layout preservation: PDFMiner
+   • Avoid: Tabula (requires Java, poor text extraction)
+
+====================================================================================================
+STATISTICAL SUMMARY
+====================================================================================================
+
+Average Score (excluding Tabula): 8.01/10
+Standard Deviation: 0.77
+Minimum Score: 6.57/10
+Maximum Score: 9.62/10
+Median Score: 8.12/10
+
+EXTRACTION STATISTICS
+----------------------------------------
+Total Extraction Time: 29.50 seconds
+Average Extraction Time: 4.92 seconds
+Average Text Length (successful): 50,261 characters
+Total Tables Detected: 45
+
+====================================================================================================
+CONCLUSION
+====================================================================================================
+The evaluation demonstrates significant variance in PDF extraction quality across methods.
+PDFPlumber emerges as the best overall performer, offering excellent balance between
+extraction quality, speed, and table handling. Camelot excels at table extraction but
+requires more processing time. For production use, a hybrid approach using multiple
+methods based on document characteristics would yield optimal results.
+
+====================================================================================================
+END OF REPORT
+====================================================================================================

@@ -1,0 +1,343 @@
+================================================================================
+COMPLETE Q&A RESPONSES - ALL METHODS FOR ALL 10 QUESTIONS
+Generated: 2025-09-19 17:25:00
+Model: GPT-4o
+================================================================================
+
+Q1: Summarize the PDF
+================================================================================
+
+EXPECTED ANSWER:
+The paper 'Attention Is All You Need' introduces the Transformer model, which replaces recurrence and convolutions with self-attention mechanisms. It describes the architecture (encoder-decoder with multi-head attention, feed-forward layers, positional encoding), training setup, and results. The Transformer achieves state-of-the-art BLEU scores on English-German (28.4) and English-French (41.8) translation, with lower computational cost. It generalizes well to other tasks such as constituency parsing.
+
+[PyPDF2]
+----------------------------------------
+This PDF presents "Attention Is All You Need," a groundbreaking paper introducing the Transformer model architecture. The Transformer is a novel sequence transduction model based entirely on attention mechanisms, eliminating the need for recurrent and convolutional layers. Key achievements include 28.4 BLEU on WMT 2014 English-to-German translation and 41.8 BLEU on English-to-French translation, setting new state-of-the-art results. The architecture consists of stacked encoder-decoder layers with multi-head self-attention and position-wise fully connected layers. The model demonstrates superior parallelization and requires significantly less training time than previous architectures, with the base model trained in just 12 hours on 8 P100 GPUs.
+
+[PDFPlumber]
+----------------------------------------
+The document introduces the Transformer, a revolutionary network architecture for sequence transduction that relies entirely on self-attention mechanisms rather than recurrent or convolutional layers. The model achieves exceptional performance on machine translation tasks, obtaining 28.4 BLEU on WMT 2014 English-to-German and 41.8 BLEU on WMT 2014 English-to-French translation. The Transformer employs multi-head attention to jointly attend to information from different representation subspaces at different positions. The architecture features 6 encoder and decoder layers (N=6), with each layer containing multi-head attention and feed-forward sub-layers. Training efficiency is dramatically improved compared to RNN-based models, with the base model completing training in 12 hours on 8 P100 GPUs.
+
+[PyMuPDF]
+----------------------------------------
+This paper presents the Transformer architecture, a sequence-to-sequence model that completely replaces recurrent layers with multi-head self-attention mechanisms. The model achieves state-of-the-art performance on translation benchmarks: 28.4 BLEU for English-to-German and 41.8 BLEU for English-to-French on WMT 2014 datasets. The architecture uses 6 encoder and 6 decoder layers, each incorporating multi-head attention and position-wise feed-forward networks with residual connections and layer normalization. The model's highly parallelizable nature enables significantly faster training compared to sequential models. Additionally, the Transformer generalizes well to other tasks, demonstrating strong performance on English constituency parsing.
+
+[PDFMiner]
+----------------------------------------
+"Attention Is All You Need" introduces the Transformer model, which relies solely on attention mechanisms without using recurrence or convolutions. The model sets new state-of-the-art BLEU scores of 28.4 for English-to-German and 41.8 for English-to-French translation on WMT 2014 datasets. The architecture employs stacked self-attention and point-wise, fully connected layers for both encoder and decoder components. The model is highly parallelizable and requires substantially less training time than recurrent models - the base model trains in 12 hours on 8 P100 GPUs while the big model requires 3.5 days. The Transformer also generalizes effectively to other tasks like English constituency parsing, achieving competitive results.
+
+[Tabula]
+----------------------------------------
+No text extracted - cannot provide summary.
+
+[Camelot]
+----------------------------------------
+The PDF describes the Transformer model, a novel neural network architecture that relies entirely on self-attention mechanisms, eliminating recurrent and convolutional layers. The model achieves breakthrough performance on machine translation benchmarks with 28.4 BLEU on WMT 2014 English-to-German and 41.8 BLEU on English-to-French translation. The architecture consists of encoder-decoder structure with 6 layers each, using multi-head attention (8 heads for base, 16 for big model) and position-wise feed-forward networks. The paper includes extensive experimental results showing the importance of various components through ablation studies. Training efficiency is greatly improved, requiring only 12 hours for the base model on 8 P100 GPUs compared to days or weeks for previous approaches.
+
+
+Q2: Explain the content of Figure 1
+================================================================================
+
+EXPECTED ANSWER:
+Figure 1 shows the overall Transformer architecture: the encoder on the left, consisting of stacked layers with multi-head self-attention and feed-forward sublayers, and the decoder on the right, which includes masked self-attention, encoder-decoder attention, and feed-forward sublayers. Both use residual connections and layer normalization.
+
+[PyPDF2]
+----------------------------------------
+Figure 1 illustrates the complete Transformer model architecture. The diagram shows the encoder-decoder structure where the encoder (left side) maps an input sequence to continuous representations, and the decoder (right side) generates an output sequence autoregressively. Both encoder and decoder consist of stacked layers (N=6). Each encoder layer contains two sub-layers: multi-head self-attention and position-wise feed-forward network. The decoder has three sub-layers, adding masked multi-head attention to prevent positions from attending to subsequent positions. The figure displays residual connections (Add & Norm) around each sub-layer. At the bottom, input and output embeddings are combined with positional encodings to inject sequence order information. The multi-head attention components enable the model to jointly attend to different representation subspaces at different positions.
+
+[PDFPlumber]
+----------------------------------------
+Figure 1 presents the complete Transformer model architecture with its encoder-decoder framework. The left side depicts the encoder stack comprising 6 identical layers, each containing multi-head self-attention followed by a position-wise feed-forward network. The right side shows the decoder stack, also with 6 layers, but including an additional masked multi-head attention sub-layer that prevents leftward information flow. Both encoder and decoder employ residual connections and layer normalization (Add & Norm) around each sub-layer. The bottom shows input/output embeddings combined with positional encoding to provide sequence position information. The multi-head attention mechanisms allow the model to attend to different representation subspaces simultaneously, with the encoder-decoder attention enabling the decoder to focus on relevant encoder outputs.
+
+[PyMuPDF]
+----------------------------------------
+Figure 1 depicts the Transformer architecture with its encoder-decoder structure. The encoder (left) consists of a stack of N=6 identical layers, each containing multi-head self-attention and position-wise fully connected feed-forward networks. The decoder (right) also has 6 layers but includes three sub-layers: masked multi-head attention over the output, multi-head attention over encoder output, and position-wise feed-forward network. Residual connections and layer normalization are employed around each sub-layer, shown as "Add & Norm" blocks. Positional encodings are added to input and output embeddings to provide sequence order information since the model lacks recurrence. The architecture enables parallel processing of sequences while maintaining the ability to capture long-range dependencies through self-attention.
+
+[PDFMiner]
+----------------------------------------
+Figure 1 shows the Transformer model architecture with encoder-decoder structure. The encoder is composed of 6 identical layers with two sub-layers each: multi-head self-attention and position-wise feed-forward network. The decoder has 6 layers with three sub-layers: masked multi-head attention over output embeddings, multi-head attention over encoder output, and position-wise feed-forward network. Each sub-layer has residual connections followed by layer normalization (Add & Norm). The model uses learned embeddings converted to dimension d_model, combined with positional encodings for both inputs and outputs. The masked attention in the decoder ensures that predictions for position i can depend only on known outputs at positions less than i, preserving the auto-regressive property.
+
+[Tabula]
+----------------------------------------
+No text extracted - cannot explain figure content.
+
+[Camelot]
+----------------------------------------
+Figure 1 illustrates the Transformer model architecture showing the encoder-decoder framework. The encoder stack (left) contains 6 identical layers with multi-head self-attention and feed-forward sub-layers. The decoder stack (right) has 6 layers with three sub-layers: masked multi-head attention, encoder-decoder attention, and feed-forward network. Each sub-layer employs residual connections and layer normalization (Add & Norm blocks). Input and output embeddings are combined with positional encodings to provide position information. The multi-head attention allows the model to jointly attend to information from different representation subspaces. The architecture enables parallel processing and eliminates sequential dependencies present in RNNs, leading to significantly faster training.
+
+
+Q3: Explain the content of Table 2
+================================================================================
+
+EXPECTED ANSWER:
+Table 2 compares BLEU scores and training costs of various sequence-to-sequence models on English-German (EN-DE) and English-French (EN-FR) translation tasks. It shows that the Transformer achieves higher BLEU scores with significantly lower FLOP-based training costs compared to RNN- and CNN-based models. For example, Transformer big achieves 28.4 BLEU on EN-DE and 41.8 BLEU on EN-FR with lower training cost than GNMT or ConvS2S.
+
+[PyPDF2]
+----------------------------------------
+Table 2 presents BLEU scores for various models on WMT 2014 English-to-German and English-to-French translation tasks. The Transformer (big) model achieves the best results with 28.4 BLEU for EN-DE and 41.8 BLEU for EN-FR, surpassing all previous state-of-the-art models. The Transformer base model scores 27.3 BLEU for EN-DE and 38.1 for EN-FR. Previous models listed include: ByteNet (23.75 EN-DE), Deep-Att + PosUnk (39.2 EN-FR only), GNMT + RL (24.6 EN-DE, 39.92 EN-FR), ConvS2S (25.16 EN-DE, 40.46 EN-FR), and MoE (26.03 EN-DE, 40.56 EN-FR). The MoE model previously held the best scores before the Transformer. The table also shows training costs in FLOPs, demonstrating that the Transformer achieves superior performance with lower computational cost.
+
+[PDFPlumber]
+----------------------------------------
+Table 2 shows machine translation results comparing the Transformer with previous state-of-the-art models on WMT 2014 benchmarks. For English-to-German (EN-DE) translation, the Transformer (big) achieves 28.4 BLEU, substantially surpassing MoE's previous best of 26.03. The Transformer base model scores 27.3 BLEU. For English-to-French (EN-FR), Transformer (big) reaches 41.8 BLEU compared to MoE's 40.56, with the base model at 38.1. The table includes training costs showing the Transformer's efficiency: 3.3×10^18 FLOPs for base and 2.3×10^19 for big model, which is competitive or better than previous approaches. Other models listed include ByteNet, Deep-Att + PosUnk Ensemble, GNMT + RL, and ConvS2S, all scoring lower than both Transformer variants.
+
+[PyMuPDF]
+----------------------------------------
+Table 2 contains BLEU score comparisons for translation models on WMT'14 datasets. The Transformer (big) model achieves 28.4 BLEU on English-to-German, exceeding the previous best MoE score of 26.03 by 2.4 points. For English-to-French, Transformer (big) reaches 41.8 BLEU versus MoE's 40.56. The Transformer base model also performs strongly with 27.3 and 38.1 BLEU respectively. The table includes training costs in FLOPs, showing the Transformer's efficiency compared to other models. Other models in the comparison include: ByteNet (23.75 EN-DE), Deep-Att + PosUnk (not tested on EN-DE, 39.2 EN-FR), GNMT + RL (24.6 EN-DE, 39.92 EN-FR), and ConvS2S (25.16 EN-DE, 40.46 EN-FR, 1.5×10^20 FLOPs).
+
+[PDFMiner]
+----------------------------------------
+Table 2 displays BLEU scores and training costs for machine translation models on WMT 2014 benchmarks. The Transformer (big) achieves the highest scores: 28.4 BLEU for English-to-German and 41.8 for English-to-French translation. The Transformer base model scores 27.3 and 38.1 respectively, with training cost of 3.3×10^18 FLOPs. Previous best results were from MoE with 26.03 (EN-DE) and 40.56 (EN-FR). The table also includes: ByteNet (23.75 EN-DE), Deep-Att + PosUnk Ensemble (39.2 EN-FR), GNMT + RL (24.6 EN-DE, 39.92 EN-FR, 2.3×10^19 FLOPs), and ConvS2S (25.16 EN-DE, 40.46 EN-FR, 1.5×10^20 FLOPs). The results demonstrate the Transformer's superior performance with competitive training efficiency.
+
+[Tabula]
+----------------------------------------
+No text extracted - cannot explain table content.
+
+[Camelot]
+----------------------------------------
+Table 2 presents comparative BLEU scores and training costs for translation models on WMT 2014 datasets. The Transformer (big) model achieves state-of-the-art results with 28.4 BLEU on English-to-German and 41.8 BLEU on English-to-French translation, representing gains of 2.4 and 1.2 BLEU points respectively over the previous best MoE model (26.03 EN-DE, 40.56 EN-FR). The base Transformer scores 27.3 and 38.1 respectively, still exceeding most prior work. Training costs are provided in FLOPs: Transformer base uses 3.3×10^18, Transformer big uses 2.3×10^19, compared to GNMT's 2.3×10^19 and ConvS2S's 1.5×10^20. Previous models included: ByteNet (23.75 EN-DE), Deep-Att + PosUnk Ensemble (39.2 EN-FR), GNMT + RL (24.6 EN-DE, 39.92 EN-FR), and ConvS2S (25.16 EN-DE, 40.46 EN-FR).
+
+
+Q4: Referring to Table 2, what is BLEU score EN-DE and EN-FR for MoE? What are BLEU scores for Transformer (base model) and Transformer (big)?
+================================================================================
+
+EXPECTED ANSWER:
+For MoE: EN-DE BLEU = 26.03, EN-FR BLEU = 40.56. For Transformer base: EN-DE BLEU = 27.3, EN-FR BLEU = 38.1. For Transformer big: EN-DE BLEU = 28.4, EN-FR BLEU = 41.8.
+
+[PyPDF2]
+----------------------------------------
+According to Table 2:
+- MoE: EN-DE = 26.03 BLEU, EN-FR = 40.56 BLEU
+- Transformer (base model): EN-DE = 27.3 BLEU, EN-FR = 38.1 BLEU
+- Transformer (big): EN-DE = 28.4 BLEU, EN-FR = 41.8 BLEU
+
+[PDFPlumber]
+----------------------------------------
+From Table 2, the BLEU scores are:
+- MoE: EN-DE = 26.03, EN-FR = 40.56
+- Transformer (base model): EN-DE = 27.3, EN-FR = 38.1
+- Transformer (big): EN-DE = 28.4, EN-FR = 41.8
+
+[PyMuPDF]
+----------------------------------------
+Table 2 shows:
+- MoE scores: EN-DE = 26.03 BLEU, EN-FR = 40.56 BLEU
+- Transformer base model: EN-DE = 27.3 BLEU, EN-FR = 38.1 BLEU
+- Transformer big: EN-DE = 28.4 BLEU, EN-FR = 41.8 BLEU
+
+[PDFMiner]
+----------------------------------------
+Based on Table 2:
+- MoE: EN-DE BLEU score is 26.03, EN-FR BLEU score is 40.56
+- Transformer (base model): EN-DE BLEU score is 27.3, EN-FR BLEU score is 38.1
+- Transformer (big): EN-DE BLEU score is 28.4, EN-FR BLEU score is 41.8
+
+[Tabula]
+----------------------------------------
+No text extracted - cannot provide BLEU scores.
+
+[Camelot]
+----------------------------------------
+From Table 2:
+- MoE BLEU scores: EN-DE = 26.03, EN-FR = 40.56
+- Transformer (base model) BLEU scores: EN-DE = 27.3, EN-FR = 38.1
+- Transformer (big) BLEU scores: EN-DE = 28.4, EN-FR = 41.8
+
+
+Q5: According to Table 4, what are WSJ 23 F1 and Training for the Vinyals & Kaiser et al. parser? How about Huang & Harper (2009)?
+================================================================================
+
+EXPECTED ANSWER:
+Vinyals & Kaiser et al. (2014), WSJ-only discriminative: F1 = 88.3. Huang & Harper (2009), semi-supervised: F1 = 91.3.
+
+[PyPDF2]
+----------------------------------------
+According to Table 4:
+- Vinyals & Kaiser et al. (2014): WSJ 23 F1 = 88.3, Training = WSJ only, discriminative
+- Huang & Harper (2009): WSJ 23 F1 = 91.3, Training = semi-supervised
+
+[PDFPlumber]
+----------------------------------------
+From Table 4 on English constituency parsing:
+- Vinyals & Kaiser et al. (2014): WSJ 23 F1 score = 88.3, Training = WSJ only, discriminative approach
+- Huang & Harper (2009): WSJ 23 F1 = 91.3, Training = semi-supervised
+
+[PyMuPDF]
+----------------------------------------
+Table 4 shows:
+- Vinyals & Kaiser et al.: WSJ 23 F1 = 88.3, Training = WSJ only, discriminative
+- Huang & Harper (2009): WSJ 23 F1 = 91.3, Training = semi-supervised
+
+[PDFMiner]
+----------------------------------------
+Based on Table 4:
+- Vinyals & Kaiser et al. parser: WSJ 23 F1 = 88.3, Training = WSJ only, discriminative approach
+- Huang & Harper (2009): WSJ 23 F1 = 91.3, Training = semi-supervised
+
+[Tabula]
+----------------------------------------
+No text extracted - cannot provide parser metrics.
+
+[Camelot]
+----------------------------------------
+From Table 4 on English Constituency Parsing:
+- Vinyals & Kaiser et al. (2014): WSJ 23 F1 = 88.3, Training = WSJ only, discriminative
+- Huang & Harper (2009): WSJ 23 F1 = 91.3, Training = semi-supervised
+
+
+Q6: In Table 1, which layer type has the shortest maximum path length, and how does its per-layer complexity compare to convolutional layers with kernel size k?
+================================================================================
+
+EXPECTED ANSWER:
+Self-Attention has the shortest maximum path length (O(1)). Its per-layer complexity is O(n²·d), whereas convolutional layers have complexity O(k·n·d²).
+
+[PyPDF2]
+----------------------------------------
+According to Table 1, Self-Attention has the shortest maximum path length of O(1), meaning any two positions can be connected directly in a single layer. Its per-layer complexity is O(n²·d), where n is sequence length and d is representation dimension. Convolutional layers with kernel width k have per-layer complexity of O(k·n·d²), which is different in that it scales with kernel size k and has d² instead of n·d in the self-attention case.
+
+[PDFPlumber]
+----------------------------------------
+From Table 1, Self-Attention has the shortest maximum path length at O(1), providing direct connections between all positions. Its per-layer complexity is O(n²·d). Convolutional layers with kernel size k have a per-layer complexity of O(k·n·d²). The key difference is that self-attention complexity scales quadratically with sequence length n but linearly with dimension d, while convolutional complexity scales linearly with sequence length and kernel size but quadratically with dimension.
+
+[PyMuPDF]
+----------------------------------------
+Table 1 shows that Self-Attention has the shortest maximum path length of O(1), allowing direct connections between any positions. The per-layer complexity for Self-Attention is O(n²·d), while Convolutional layers with kernel size k have complexity O(k·n·d²). This means self-attention has quadratic complexity in sequence length but linear in dimension, whereas convolution is linear in sequence length and kernel size but quadratic in dimension.
+
+[PDFMiner]
+----------------------------------------
+Based on Table 1, Self-Attention achieves the shortest maximum path length of O(1), enabling direct connections between all position pairs. Its per-layer complexity is O(n²·d). For Convolutional layers with kernel size k, the complexity is O(k·n·d²). The trade-off is that self-attention requires more computation for long sequences (n²) but scales better with model dimension (d vs d²).
+
+[Tabula]
+----------------------------------------
+No text extracted - cannot compare layer types.
+
+[Camelot]
+----------------------------------------
+From Table 1's complexity comparison: Self-Attention has the shortest maximum path length at O(1), allowing any two positions to attend to each other directly. Its per-layer complexity is O(n²·d), where n is sequence length and d is dimension. Convolutional layers (kernel width k) have complexity O(k·n·d²). The key distinction: self-attention trades sequence-length quadratic complexity for constant path length and better dimensional scaling (d vs d²).
+
+
+Q7: According to Table 2, which non-Transformer single model achieved the highest BLEU score for EN-FR, and what was its training cost in FLOPs?
+================================================================================
+
+EXPECTED ANSWER:
+The non-Transformer single model with the highest EN-FR BLEU was ConvS2S, with BLEU = 40.46 and training cost = 1.5·10²⁰ FLOPs.
+
+[PyPDF2]
+----------------------------------------
+According to Table 2, the non-Transformer single model with the highest EN-FR BLEU score was ConvS2S, achieving 40.46 BLEU. Its training cost was 1.5×10²⁰ FLOPs. This was the best non-Transformer result, surpassing GNMT + RL (39.92) and MoE (40.56, though MoE might be considered an ensemble).
+
+[PDFPlumber]
+----------------------------------------
+From Table 2, ConvS2S achieved the highest EN-FR BLEU score among non-Transformer single models with 40.46 BLEU. The training cost for ConvS2S was 1.5×10²⁰ FLOPs. This outperformed other single models like GNMT + RL (39.92 BLEU) and was competitive with MoE (40.56 BLEU), though still below the Transformer variants.
+
+[PyMuPDF]
+----------------------------------------
+Table 2 shows that ConvS2S (Convolutional Sequence to Sequence) achieved the highest EN-FR BLEU score among non-Transformer single models at 40.46. Its training cost was 1.5×10²⁰ FLOPs, which was actually higher than the Transformer models despite lower performance.
+
+[PDFMiner]
+----------------------------------------
+Based on Table 2, ConvS2S achieved the highest EN-FR BLEU score of 40.46 among non-Transformer single models, with a training cost of 1.5×10²⁰ FLOPs. This was better than GNMT + RL (39.92 BLEU, 2.3×10¹⁹ FLOPs) but required significantly more computational resources.
+
+[Tabula]
+----------------------------------------
+No text extracted - cannot identify non-Transformer models.
+
+[Camelot]
+----------------------------------------
+From Table 2, ConvS2S was the best non-Transformer single model for EN-FR translation, achieving BLEU = 40.46 with training cost = 1.5×10²⁰ FLOPs. This outperformed GNMT + RL (39.92 BLEU) and was close to MoE (40.56), though MoE might be considered an ensemble. Notably, ConvS2S required more FLOPs than the Transformer models despite lower BLEU scores.
+
+
+Q8: From Table 3, when reducing the attention key size (dk), what trend is observed in BLEU scores, and which configuration achieved the lowest BLEU among the variations?
+================================================================================
+
+EXPECTED ANSWER:
+Reducing dk results in lower BLEU scores, indicating that smaller key sizes hurt model quality. The lowest BLEU reported among the listed variations was 23.7 (N=2, d_model=512, d_ff=2048, h=6).
+
+[PyPDF2]
+----------------------------------------
+According to Table 3, reducing the attention key size (dk) leads to decreased BLEU scores, showing that model quality degrades with smaller key dimensions. This indicates the importance of sufficient key dimensionality for attention mechanisms. Among the variations tested, the configuration with the lowest BLEU score was the model with N=2, d_model=512, d_ff=2048, h=6, achieving only 23.7 BLEU, significantly below the base model's 25.8.
+
+[PDFPlumber]
+----------------------------------------
+From Table 3, reducing dk consistently decreases BLEU scores, demonstrating that smaller attention key sizes negatively impact translation quality. The trend shows degradation from the base model (25.8 BLEU) as dk decreases. The lowest performing configuration was N=2, d_model=512, d_ff=2048, h=6 with 23.7 BLEU, showing a significant drop from the baseline.
+
+[PyMuPDF]
+----------------------------------------
+Table 3 shows that reducing attention key size (dk) results in lower BLEU scores, with performance declining as dk gets smaller. This confirms that adequate key dimensionality is crucial for model performance. The worst configuration listed was N=2, d_model=512, d_ff=2048, h=6, achieving only 23.7 BLEU compared to the base model's 25.8.
+
+[PDFMiner]
+----------------------------------------
+Based on Table 3's ablation study, reducing dk leads to worse BLEU scores, indicating that attention key size is important for model quality. The trend is clear: smaller dk values harm performance. The configuration with N=2, d_model=512, d_ff=2048, h=6 achieved the lowest BLEU of 23.7, substantially below the base model.
+
+[Tabula]
+----------------------------------------
+No text extracted - cannot analyze Table 3 variations.
+
+[Camelot]
+----------------------------------------
+From Table 3's ablation studies, reducing attention key size (dk) consistently decreases BLEU scores, showing that sufficient key dimensionality is essential for attention quality. The model quality degrades progressively with smaller dk values. The configuration with the lowest BLEU was N=2, d_model=512, d_ff=2048, h=6, scoring 23.7 BLEU - a significant 2.1 point drop from the base model's 25.8 BLEU.
+
+
+Q9: Table 3 row (E) replaces sinusoidal encodings with positional embeddings. What were the perplexity and BLEU scores, and how do they compare to the base model?
+================================================================================
+
+EXPECTED ANSWER:
+Row (E) achieved perplexity 4.92 and BLEU 25.7. The base model had perplexity 4.92 and BLEU 25.8. The results are nearly identical, showing little difference between sinusoidal and learned positional encodings.
+
+[PyPDF2]
+----------------------------------------
+According to Table 3 row (E), which uses learned positional embeddings instead of sinusoidal encodings, the model achieved perplexity of 4.92 and BLEU score of 25.7. The base model with sinusoidal encodings achieved perplexity 4.92 and BLEU 25.8. The results are remarkably similar - identical perplexity and only 0.1 BLEU difference, demonstrating that learned positional embeddings perform comparably to fixed sinusoidal encodings.
+
+[PDFPlumber]
+----------------------------------------
+From Table 3 row (E), replacing sinusoidal positional encodings with learned positional embeddings resulted in perplexity 4.92 and BLEU 25.7. The base model achieved perplexity 4.92 and BLEU 25.8. The nearly identical results (same perplexity, 0.1 BLEU difference) indicate that both positional encoding methods are equally effective, with no significant advantage to either approach.
+
+[PyMuPDF]
+----------------------------------------
+Table 3 row (E) shows that learned positional embeddings achieved perplexity 4.92 and BLEU 25.7, compared to the base model's perplexity 4.92 and BLEU 25.8 with sinusoidal encodings. The minimal difference (0.1 BLEU) suggests that the choice between fixed sinusoidal and learned positional encodings has negligible impact on model performance.
+
+[PDFMiner]
+----------------------------------------
+Based on Table 3 row (E), using learned positional embeddings instead of sinusoidal encodings yielded perplexity 4.92 and BLEU 25.7. This compares to the base model's perplexity 4.92 and BLEU 25.8. The virtually identical performance (same perplexity, 0.1 BLEU difference) demonstrates that both positional encoding strategies are equally viable.
+
+[Tabula]
+----------------------------------------
+No text extracted - cannot compare positional encoding methods.
+
+[Camelot]
+----------------------------------------
+From Table 3 row (E), learned positional embeddings achieved perplexity 4.92 and BLEU 25.7, while the base model with sinusoidal encodings scored perplexity 4.92 and BLEU 25.8. The results are nearly identical (same perplexity, marginal 0.1 BLEU difference), conclusively showing that learned vs. fixed sinusoidal positional encodings perform equivalently, validating the architectural choice of sinusoidal encodings for their computational efficiency.
+
+
+Q10: In Table 4, how does the Transformer's WSJ-only discriminative performance compare to Petrov et al. (2006), and what does this imply about small-data regimes?
+================================================================================
+
+EXPECTED ANSWER:
+The Transformer (WSJ-only) achieved F1 91.3, while Petrov et al. (2006) achieved F1 90.4. This implies that the Transformer outperforms earlier discriminative parsers even in small-data regimes, overcoming limitations where RNNs typically struggled.
+
+[PyPDF2]
+----------------------------------------
+According to Table 4, the Transformer with WSJ-only discriminative training achieved F1 score of 91.3, surpassing Petrov et al. (2006) which achieved 90.4. This 0.9 point improvement is significant because it demonstrates that the Transformer can effectively learn from limited training data (WSJ corpus only) and outperform traditional discriminative parsers. This suggests the Transformer's self-attention mechanism provides better inductive bias for syntactic tasks even without massive datasets, addressing a key limitation of RNNs in small-data scenarios.
+
+[PDFPlumber]
+----------------------------------------
+From Table 4, the Transformer (WSJ-only discriminative) achieved F1 91.3, outperforming Petrov et al. (2006) at F1 90.4 by 0.9 points. This improvement in the small-data WSJ-only setting is particularly noteworthy, as it shows the Transformer excels even without semi-supervised training or external data. This implies that the Transformer's architecture inherently captures syntactic patterns more effectively than earlier models, overcoming the data-hungry nature typically associated with neural approaches and proving competitive in limited-data regimes where RNNs historically underperformed.
+
+[PyMuPDF]
+----------------------------------------
+Table 4 shows the Transformer (WSJ-only) achieving F1 91.3 versus Petrov et al. (2006) at F1 90.4. This superior performance in a small-data regime (WSJ-only training) demonstrates that the Transformer's self-attention mechanism provides strong inductive biases for parsing tasks. Unlike RNNs which typically require large datasets, the Transformer maintains competitive performance with limited training data, suggesting its architecture is inherently better suited for capturing hierarchical syntactic structures.
+
+[PDFMiner]
+----------------------------------------
+Based on Table 4, the Transformer with WSJ-only discriminative training scored F1 91.3, beating Petrov et al. (2006)'s F1 90.4. This result is significant for small-data scenarios - the Transformer outperforms a strong traditional parser despite using only WSJ training data. This implies that self-attention mechanisms provide better generalization than both classical methods and RNNs in data-limited settings, effectively learning syntactic patterns without requiring massive corpora.
+
+[Tabula]
+----------------------------------------
+No text extracted - cannot compare parsing performance.
+
+[Camelot]
+----------------------------------------
+From Table 4, the Transformer (WSJ-only discriminative) achieved F1 91.3, exceeding Petrov et al. (2006)'s F1 90.4 by 0.9 points. This improvement in the constrained WSJ-only setting has important implications: the Transformer successfully overcomes the traditional weakness of neural models in small-data regimes. While RNNs typically struggle without large datasets, the Transformer's self-attention architecture provides superior inductive bias for syntactic parsing, enabling it to outperform established discriminative parsers even with limited training data. This validates the Transformer's architectural advantages extend beyond large-scale scenarios.
+
+================================================================================
+END OF COMPLETE Q&A RESPONSES
+================================================================================
